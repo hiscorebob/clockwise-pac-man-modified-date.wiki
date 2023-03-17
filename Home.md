@@ -3,10 +3,10 @@ Welcome to the clockwise-pac-man-modified-date wiki!
 I used an ESP32 from AZ-Delivery, for this one to get working I needed to modify pinout in file:
 
 .pio\libdeps\esp32dev\ESP32 HUB75 LED MATRIX PANEL DMA Display\src\platforms\esp32\esp32-default-pins.hpp
-
+```
 #pragma once
 
-```#define R1_PIN_DEFAULT  25
+#define R1_PIN_DEFAULT  25
 #define G1_PIN_DEFAULT  26
 #define B1_PIN_DEFAULT  27
 #define R2_PIN_DEFAULT  14
