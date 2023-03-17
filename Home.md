@@ -21,4 +21,5 @@ I used an ESP32 from AZ-Delivery, for this one to get working I needed to modify
             
 #define LAT_PIN_DEFAULT 4
 #define OE_PIN_DEFAULT  15
-#define CLK_PIN_DEFAULT 16```
+#define CLK_PIN_DEFAULT 16
+```
